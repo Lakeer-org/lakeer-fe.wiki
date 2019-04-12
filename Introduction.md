@@ -17,9 +17,16 @@ We're always interested in hearing feature requests/collaboration ideas. Write t
 
 **Table of contents**
 
-1. Definition
-2. Installation
+1. [Definition](https://github.com/Lakeer-org/lakeer-fe/wiki/Definitions)
+2. [Installation](https://github.com/Lakeer-org/lakeer-fe/wiki/Installation)
 3. Searching metric
 4. Adding a metric
 5. Adding metric within map
-6. 
+6. Choose and add a metric
+7. Adding a metric within map
+8. Enabling a metric
+9. Adding Buffer
+10. Adding difference layer
+11. Adding a raster layer
+12. Enabling live traffic data
+13. Saving and sharing
