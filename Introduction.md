@@ -16,6 +16,7 @@ CitySight's first build was supported by N/Core & Cisco, as well as personal don
 We're always interested in hearing feature requests/collaboration ideas. Write to dipika@lakeer.org to get in touch.
 
 **Table of contents**
+***
 
 1. [Definition](https://github.com/Lakeer-org/lakeer-fe/wiki/Definitions)
 2. [Installation](https://github.com/Lakeer-org/lakeer-fe/wiki/Installation)
@@ -30,3 +31,18 @@ We're always interested in hearing feature requests/collaboration ideas. Write t
 11. Adding a raster layer
 12. Enabling live traffic data
 13. Saving and sharing
+
+**Contributing:**
+***
+
+Larger projects often have sections on contributing to their project, in which contribution instructions are outlined. Sometimes, this is a separate file. If you have specific contribution preferences, explain them so that other developers know how to best contribute to your work. To learn more about how to help others contribute, check out the guide for setting guidelines for repository contributors.
+
+**Credits:**
+***
+
+Include a section for credits in order to highlight and link to the authors of your project.
+
+**License:**
+***
+
+Finally, include a section for the license of your project. For more information on choosing a license, check out GitHub’s licensing guide!
