@@ -1,4 +1,4 @@
-**About us**
+## About us
 
 Lakeer is focused on making Indian cities more equitable through data-driven and inclusive urban governance. At the heart of our work is our open-source tool, CitySight, which is a user-friendly map visualization of quality of life in cities based on data from public and private sources. We open-sourced it for other civil society organizations and academics interested in urban governance policy-making and advocacy; though anyone is welcome to use it.
 
