@@ -2,7 +2,8 @@
 
 Lakeer is focused on making Indian cities more equitable through data-driven and inclusive urban governance. At the heart of our work is our open-source tool, CitySight, which is a user-friendly map visualization of quality of life in cities based on data from public and private sources. We open-sourced it for other civil society organizations and academics interested in urban governance policy-making and advocacy; though anyone is welcome to use it.
 
-**Table of contents**
+## Table of contents
+
 * [Introduction](https://github.com/Lakeer-org/lakeer-fe/wiki/Introduction)
 * [Definition](https://github.com/Lakeer-org/lakeer-fe/wiki/Definitions)
 * [Installation](https://github.com/Lakeer-org/lakeer-fe/wiki/Installation)
@@ -18,16 +19,14 @@ Lakeer is focused on making Indian cities more equitable through data-driven and
 * Enabling live traffic data
 * Saving and sharing
 
-**Contributing:**
+## Contributing:
 
 Larger projects often have sections on contributing to their project, in which contribution instructions are outlined. Sometimes, this is a separate file. If you have specific contribution preferences, explain them so that other developers know how to best contribute to your work. To learn more about how to help others contribute, check out the guide for setting guidelines for repository contributors.
 
-**Credits:**
-***
+## Credits:
 
 Include a section for credits in order to highlight and link to the authors of your project.
 
-**License:**
-***
+## License:
 
 Finally, include a section for the license of your project. For more information on choosing a license, check out GitHub’s licensing guide!
