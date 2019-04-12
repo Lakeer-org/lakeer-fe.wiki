@@ -6,20 +6,20 @@ Lakeer is focused on making Indian cities more equitable through data-driven and
 **Table of contents**
 ***
 
-1. [Introduction](https://github.com/Lakeer-org/lakeer-fe/wiki/Introduction)
-2. [Definition](https://github.com/Lakeer-org/lakeer-fe/wiki/Definitions)
-3. [Installation](https://github.com/Lakeer-org/lakeer-fe/wiki/Installation)
-4. Searching metric
-5. Adding a metric
-6. Adding metric within map
-7. Choose and add a metric
-8. Adding a metric within map
-9. Enabling a metric
-10. Adding Buffer
-11. Adding difference layer
-12. Adding a raster layer
-13. Enabling live traffic data
-14. Saving and sharing
+* [Introduction](https://github.com/Lakeer-org/lakeer-fe/wiki/Introduction)
+* [Definition](https://github.com/Lakeer-org/lakeer-fe/wiki/Definitions)
+* [Installation](https://github.com/Lakeer-org/lakeer-fe/wiki/Installation)
+* Searching metric
+* Adding a metric
+* Adding metric within map
+* Choose and add a metric
+* Adding a metric within map
+* Enabling a metric
+* Adding Buffer
+* Adding difference layer
+* Adding a raster layer
+* Enabling live traffic data
+* Saving and sharing
 
 **Contributing:**
 ***
