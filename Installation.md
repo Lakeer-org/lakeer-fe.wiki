@@ -32,7 +32,7 @@ Note:
 
 * Make sure the `.env.development` file has the proper local URL.
 
-** Google Map API **
+**Google Map API**
 
 We have used google maps API for the analysis. Some of the features that we used are
 
