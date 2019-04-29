@@ -6,3 +6,8 @@ Follow the below mentioned steps to create an Analysis on the platform:
  > ![](https://s3.amazonaws.com/opensource-wiki-images/create_analysis_btn.png)
 
 3. Now it gets redirected to the map page
+
+
+### Technical Details
+
+Currently the create analysis will redirect to indices (Map page).
