@@ -34,7 +34,7 @@ Note:
 
 **Google Map API**
 
-We have used google maps API for the analysis. Some of the features that we used are
+Entire analysis can be created on google map. Some of the features that we used are
 
 * For loading boundary [loadGeoJson](https://developers.google.com/maps/documentation/javascript/datalayer) is used.
 
