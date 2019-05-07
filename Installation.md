@@ -45,3 +45,13 @@ Entire analysis can be created on google map. Some of the features that we used 
 * For loading [polyline](https://developers.google.com/maps/documentation/javascript/examples/polyline-simple) `gmap-polyline` component of vue2-google maps is used.
 
 * For loading [info window](https://developers.google.com/maps/documentation/javascript/examples/infowindow-simple) `gmap-info-window` component of vue2-google maps is used.
+
+### Deployment Instructions
+
+Now all we need to deploy to Heroku is:
+
+```
+git push heroku master
+```
+
+Alternatively this can be automated from the heroku dashboard, when ever pushed to staging this deployment triggers.
