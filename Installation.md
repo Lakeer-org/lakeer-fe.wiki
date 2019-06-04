@@ -36,7 +36,7 @@ Note:
 
 Entire analysis can be created on google map. Some of the features that we used are
 
-* For loading boundary [loadGeoJson](https://developers.google.com/maps/documentation/javascript/datalayer) is used.
+* For loading boundary [loadGeoJson is used.
 
 * For loading [markers](https://developers.google.com/maps/documentation/javascript/markers) `GmapMarker` component of vue2-google maps is used.
 
