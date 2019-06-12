@@ -15,7 +15,7 @@ Lakeer is focused on making Indian cities more equitable through data-driven and
 * [Adding Heatmap](https://github.com/Lakeer-org/lakeer-fe/wiki/Applying-Heatmap)
 * Adding a raster layer (Coming soon)
 * [Enabling live traffic data](https://github.com/Lakeer-org/lakeer-fe/wiki/Enabling-Live-Traffic-Data)
-* [Saving and sharing] (https://github.com/Lakeer-org/lakeer-fe/wiki/Saving-and-Sharing)
+* [Saving and sharing](https://github.com/Lakeer-org/lakeer-fe/wiki/Saving-and-Sharing)
 
 ## Contributing:
 
@@ -25,13 +25,13 @@ Larger projects often have sections on contributing to their project, in which c
 
 **Authors of this project**
 Commutatus team: 
-[Anbu](https://github.com/anbublacky)
-[Karan](https://github.com/Karan0708)
-[Michael Kevin Victor] (https://github.com/mikevic)
+* [Anbu](https://github.com/anbublacky)
+* [Karan](https://github.com/Karan0708)
+* [Michael Kevin Victor](https://github.com/mikevic)
 
 Lakeer team:
-[Dipika Prasad] (https://github.com/dipika-prasad)
-[Rajesvari Parasa] (https://github.com/rajesvariparasa)
+* [Dipika Prasad](https://github.com/dipika-prasad)
+* [Rajesvari Parasa](https://github.com/rajesvariparasa)
 
 Thanks to N/Core team and Cisco CSR for providing funding support for this project.
 
