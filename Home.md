@@ -14,12 +14,12 @@ Lakeer is focused on making Indian cities more equitable through data-driven and
 * [Adding difference layer](https://github.com/Lakeer-org/lakeer-fe/wiki/Applying-difference-layer)
 * [Adding Heatmap](https://github.com/Lakeer-org/lakeer-fe/wiki/Applying-Heatmap)
 * Adding a raster layer (Coming soon)
-* Enabling live traffic data
+* [Enabling live traffic data](https://github.com/Lakeer-org/lakeer-fe/wiki/Enabling-Live-Traffic-Data)
 * Saving and sharing
 
 ## Contributing:
 
-Larger projects often have sections on contributing to their project, in which contribution instructions are outlined. Sometimes, this is a separate file. If you have specific contribution preferences, explain them so that other developers know how to best contribute to your work. To learn more about how to help others contribute, check out the guide for setting guidelines for repository contributors.
+Larger projects often have sections on contributing to their project, in which contribution instructions are outlined. Sometimes, this is a separate file. If you have specific contribution preferences, explain to them so that other developers know how to best contribute to your work. To learn more about how to help others contribute, check out the guide for setting guidelines for repository contributors.
 
 ## Credits:
 
