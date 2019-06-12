@@ -13,7 +13,7 @@ Lakeer is focused on making Indian cities more equitable through data-driven and
 * [Adding Buffer](https://github.com/Lakeer-org/lakeer-fe/wiki/Adding-buffer-for-each-metric)
 * [Adding difference layer](https://github.com/Lakeer-org/lakeer-fe/wiki/Applying-difference-layer)
 * [Adding Heatmap](https://github.com/Lakeer-org/lakeer-fe/wiki/Applying-Heatmap)
-* Adding a raster layer
+* Adding a raster layer (Coming soon)
 * Enabling live traffic data
 * Saving and sharing
 
