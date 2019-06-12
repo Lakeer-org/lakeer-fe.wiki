@@ -6,5 +6,5 @@ A boundary layer is pre-applied when you land on this page. You can change the b
 > ![add_layer](https://user-images.githubusercontent.com/25347633/59329028-7e062780-8d0b-11e9-988f-dc3ac8747bd1.JPG)
 6. Select a metric - the user can select more than one metric 
 > ![metric_selection](https://user-images.githubusercontent.com/25347633/59328624-74c88b00-8d0a-11e9-94a3-2ea0edef512a.JPG)
-7. The metric will be added to the Left hand panel(4). The user should click on the eye icon next to the metric to activate it. This icon will appear when the user hovers on top of the metric.
+7. The metric will be added to the left-hand panel(4). The user should click on the eye icon next to the metric to activate it. This icon will appear when the user hovers on top of the metric.
 > ![](https://s3.amazonaws.com/opensource-wiki-images/activating_metric.png)
