@@ -1,4 +1,5 @@
 The user can create a difference layer only when a buffer radius is added. The difference radius can be created by the following steps
+
     1. Clicking on "Add a layer"
     2. Clicking on "Create a difference layer". 
 
