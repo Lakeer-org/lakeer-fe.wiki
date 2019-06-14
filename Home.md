@@ -32,7 +32,3 @@ Lakeer team:
 * [Rajesvari Parasa](https://github.com/rajesvariparasa)
 
 Thanks to N/Core team and Cisco CSR for providing funding support for this project.
-
-## License:
-
-Finally, include a section for the license of your project. For more information on choosing a license, check out GitHub’s licensing guide!
