@@ -21,6 +21,7 @@ Lakeer is focused on making Indian cities more equitable through data-driven and
 ## Credits:
 
 **Authors of this project**
+
 Commutatus team: 
 * [Anbu](https://github.com/anbublacky)
 * [Karan](https://github.com/Karan0708)
