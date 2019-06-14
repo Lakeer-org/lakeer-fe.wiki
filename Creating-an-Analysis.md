@@ -4,8 +4,8 @@ Follow the below mentioned steps to create an Analysis on the platform:
 
 2. The user is redirected to the analysis page.
 >![](https://s3.amazonaws.com/opensource-wiki-images/Map_layout.png)
-**In the analysis page the user can do the following. Use the number as a refernce:**
 
+In the analysis page the user can do the following. Use the number as a reference:
 1. Go back to the dashboard 
 2. Change the name of the analysis
 3. A boundary layeris pre-applied when you land on this page. You can change the boundary layer by choosing a boundary from the drop down
@@ -38,10 +38,10 @@ Follow the below mentioned steps to create an Analysis on the platform:
     3. Select the metics that needs to be used along with the boundary layer for reference
 > ![](https://s3.amazonaws.com/opensource-wiki-images/create_diff_modal.png)
 
-    4. The metric list will only show metrics and boundaries which are currently active. On clicking "Confirm", the heat map is created
+12. The metric list will only show metrics and boundaries which are currently active. On clicking "Confirm", the heat map is created
 > ![](https://s3.amazonaws.com/opensource-wiki-images/heatmap.png)
 
-    5. The user can view the legend in the legend section
+12. The user can view the legend in the legend section
 > ![](https://s3.amazonaws.com/opensource-wiki-images/legend.png)
 
 ---
