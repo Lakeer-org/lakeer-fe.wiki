@@ -5,5 +5,5 @@ The user can create a difference layer only when a buffer radius is added. The d
 The user will need to select the following in-order to create the heatmap:
 1. Metric they want to use
 2. Reference boundary layer 
-> ![](https://s3.amazonaws.com/opensource-wiki-images/create_diff_modal.png)
-> ![](https://s3.amazonaws.com/opensource-wiki-images/difference_layer.png)
+> ![](https://user-images.githubusercontent.com/48439598/65941656-2ec63d00-e449-11e9-9600-a441f1c421ca.png)
+> ![](https://user-images.githubusercontent.com/48439598/65941685-3c7bc280-e449-11e9-81a7-a85bed3360c0.png)
