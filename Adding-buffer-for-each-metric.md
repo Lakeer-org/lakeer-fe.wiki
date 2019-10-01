@@ -1,2 +1,2 @@
 The user can create a buffer radius by clicking on the "Add buffer" button and filling in the desired radius of the buffer 
-> ![](https://s3.amazonaws.com/opensource-wiki-images/buffer.png)
+> ![](https://user-images.githubusercontent.com/48439598/65941601-12c29b80-e449-11e9-803e-98c69c10905a.png)
