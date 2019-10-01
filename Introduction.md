@@ -1,7 +1,7 @@
 Lakeer is focused on making Indian cities more equitable through data-driven and inclusive urban governance. At the heart of our work is our open-source tool, CitySight, which is a user-friendly map visualization of quality of life in cities based on data from public and private sources. We open-sourced it for other civil society organizations and academics interested in urban governance policy-making and advocacy; though anyone is welcome to use it.
 We built the first version of CitySight for the city of Hyderabad in India with a focus on the indicators shown below. It can be customized to any indicator that has location data.
 
-https://user-images.githubusercontent.com/48439598/65941037-a85d2b80-e447-11e9-9271-cb03144f63be.jpeg
+![](https://user-images.githubusercontent.com/48439598/65941037-a85d2b80-e447-11e9-9271-cb03144f63be.jpeg)
 
 The key features of CitySight's current build are -
 1. Build map overlays to understand complex, interconnected urban issues
