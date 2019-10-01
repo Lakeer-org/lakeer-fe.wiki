@@ -1,2 +1,2 @@
 On clicking the "Eye" icon, the metric is activated and the user has the ability to change the colour of the pointer and the style of the pointer
-> ![](https://s3.amazonaws.com/opensource-wiki-images/marker_color.png)
+> ![](https://user-images.githubusercontent.com/48439598/65942751-91203d00-e44b-11e9-9c05-76c62bb4e0d8.png)
