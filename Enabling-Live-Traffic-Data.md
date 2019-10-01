@@ -23,7 +23,7 @@ b) Added directly to the map dashboard while creating an analysis.
 ![](https://user-images.githubusercontent.com/48439598/65943121-5c60b580-e44c-11e9-8960-409f2ae23f3a.jpeg)
 3. Click on General Dataset > Road Traffic > Select 'Live Traffic'. Click 'Done'.
 
-![](https://user-images.githubusercontent.com/48439598/65943171-7bf7de00-e44c-11e9-8a9c-5e04d907e40a.png))
+![](https://user-images.githubusercontent.com/48439598/65943171-7bf7de00-e44c-11e9-8a9c-5e04d907e40a.png)
 4. The Live Traffic Data layer will be added to the map dashboard.
 
 ![](https://user-images.githubusercontent.com/48439598/65943215-929e3500-e44c-11e9-9a3e-4d8ca841db49.jpeg)
